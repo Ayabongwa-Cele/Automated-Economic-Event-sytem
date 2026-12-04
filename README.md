@@ -122,7 +122,7 @@ The following screenshot shows the integrated system executing and producing out
 The project includes a dashboard for visualising system performance and presenting relevant analytical information.
 
 ### Dashboard Overview
-![Dashboard Overview](<Screenshots 2026-12-04 144513.png>)
+![Dashboard Overview](<Screenshot 2026-12-04 144513.png>)
 
 ### Performance Analytics
 ![Performance Analytics](<Screenshot 2026-12-04 144726.png>)
