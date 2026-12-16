@@ -126,4 +126,4 @@ The project includes a dashboard for visualising system performance and presenti
 
 ### Performance Analytics
 ![Performance Analytics](<Screenshot 2026-12-04 144726.png>)
-![Performance Analytics](<Screenshot_20261216_211201_MetaTrader5.jpg>)
+![Performance Analytics](<Screenshot_20261216_211201_MetaTrader 5.jpg>)
